@@ -48,10 +48,6 @@ Make sure you have the following installed:
 - npm
 - Visual Studio Code (or any code editor)
 
-**5. Open in browser**
-
-Visit the local URL displayed in the terminal to explore the dashboard.
-
 ## 📈 Dashboard Overview
 
 The dashboard presents information through:
